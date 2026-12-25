@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@rzymek/rally-the-troops-module':
-        specifier: ^0.1.0
-        version: 0.1.0(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6))(vitest@5.0.5(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6)))
+        specifier: ^0.6.0
+        version: 0.6.0(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6))(vitest@5.0.5(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6)))
     devDependencies:
       '@types/node':
         specifier: ^26.6.6
@@ -432,8 +432,9 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
-  '@rzymek/rally-the-troops-module@0.1.0':
-    resolution: {integrity: sha512-moe4j6yhYWQNjuMdq752uFP+SKp9Ed/RpoHoXtR1hpl3hyORp9Hv03cjKtTW3pMZTJcFXqP/PXybn0VRbqK0tw==}
+  '@rzymek/rally-the-troops-module@0.6.0':
+    resolution: {integrity: sha512-tcZ4mAqjFihPxAmCzLg/NwJU2kHsnhKfyexIT6/9SKBj4N1ujK4WReFyn69tZbfs8pH92s5lrNzbQHBXGtfc/A==}
+    hasBin: true
     peerDependencies:
       vite: ^8.3.5
       vitest: ^5.0.5
@@ -1169,7 +1170,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@rzymek/rally-the-troops-module@0.1.0(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6))(vitest@5.0.5(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6)))':
+  '@rzymek/rally-the-troops-module@0.6.0(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6))(vitest@5.0.5(@types/node@26.6.6)(vite@8.3.5(@types/node@26.6.6)))':
     dependencies:
       sharp: 0.35.5(@types/node@26.6.6)
       vite: 8.3.5(@types/node@26.6.6)
